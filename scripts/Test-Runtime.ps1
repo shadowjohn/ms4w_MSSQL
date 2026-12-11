@@ -346,7 +346,7 @@ $checks = @(
         Name = 'Apache'
         RelativePath = 'ms4w_MSSQL\Apache\bin\httpd.exe'
         ArgumentList = @('-v')
-        ExpectedPattern = 'Apache/2\.4\.71(?:\s|$)'
+        ExpectedPattern = 'Apache/2\.4\.72(?:\s|$)'
     },
     @{
         Name = 'PHP'

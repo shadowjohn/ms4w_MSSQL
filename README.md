@@ -30,13 +30,13 @@ MS4W 4.0.4
 
 可直接使用的 Windows x64 壓縮包放在 [GitHub Releases](https://github.com/shadowjohn/ms4w_MSSQL/releases)。每個版本會一併提供 `SHA256SUMS.txt` 與 `release-manifest.json`，方便核對下載檔、來源 commit、核心工具版本與簽章狀態。
 
-目前發行版：[v2026.11.20](https://github.com/shadowjohn/ms4w_MSSQL/releases/tag/v2026.11.20)。更新 PHP Windows 8.3.37，兩個 SQLite extensions 同步重編，保留 SQLite 3.54.1、RTree、SpatiaLite 與 SQLSRV；Apache 2.4.71 與 VC runtime 維持不變，完整內容見 [版本說明](docs/releases/v2026.11.20.md)。
+目前發行版：[v2026.12.11](https://github.com/shadowjohn/ms4w_MSSQL/releases/tag/v2026.12.11)。更新 Apache 2.4.72、OpenSSL 3.5.10、Expat 2.11.0 與 ModSecurity 重編套件；PHP 維持 8.3.37，完整內容見 [版本說明](docs/releases/v2026.12.11.md)。
 
 主要執行檔目前沒有 Authenticode 簽章，Windows 可能顯示未知發行者警告。下載後請先核對 SHA-256，再完整解壓縮；不要只複製單一 EXE 或 DLL。
 
 這個 ZIP 已採用 **app-local Microsoft Visual C++ v14 runtime**：x64 Apache、PHP 使用 x64 DLL，x86 MapServer 與 legacy CGI 使用 x86 DLL，均已放在各自的實際載入目錄，不需要使用者另外安裝 Visual C++ Redistributable。runtime 來源版本與每個 DLL 的 SHA-256 請見 `ms4w_MSSQL/VC_RUNTIME_X64.json` 與 `ms4w_MSSQL/VC_RUNTIME_X86.json`；不要自行以來路不明的 DLL 覆蓋。
 
-由 v2026.11.13 升級時，本次只需同步 PHP 管理檔案與根目錄 PHP_RUNTIME.json，保留各主機設定。較舊版本的 Apache／VC 更新範圍見 [先前上架清單](docs/apache-2.4.71-php-refresh.md)。
+v2026.12.11 已更新 Apache 2.4.72、OpenSSL 3.5.10、Expat 2.11.0 與 ModSecurity 2.9.15 的 12/5 重編版本；PHP 維持 8.3.37。由 v2026.11.20 升級的檔案範圍與驗證見 [Apache 更新說明](docs/apache-2.4.72-upgrade.md)。較舊版本的 Apache／VC 更新範圍見 [先前上架清單](docs/apache-2.4.71-php-refresh.md)。
 
 PHP 8.3.37 的官方來源、重編流程、部署與防護軟體執行限制見 [更新說明](docs/php-8.3.37-upgrade.md)。
 
@@ -44,7 +44,7 @@ PHP 8.3.37 的官方來源、重編流程、部署與防護軟體執行限制見
 
 | 元件 | 版本 / 狀態 | 位置 |
 |---|---|---|
-| Apache | Apache/2.4.71 Win64，Apache Lounge VS18 build 2026-11-11 | `ms4w_MSSQL/Apache/bin/httpd.exe` |
+| Apache | Apache/2.4.72 Win64，Apache Lounge VS18 build 2026-12-08 | `ms4w_MSSQL/Apache/bin/httpd.exe` |
 | PHP | PHP Windows 8.3.37 ZTS x64、Visual C++ 2019、Zend OPcache；SQLite3 extension 內含 SQLite 3.54.1 與 RTree | `ms4w_MSSQL/Apache/php/php.exe` |
 | PHP Apache module | `php8apache2_4.dll` | `ms4w_MSSQL/Apache/php/` |
 | PHP FastCGI | PHP Windows 8.3.37 x64，供 Apache 執行 PHP；舊 `cgi-bin` PHP 5／7 runtime 已移除 | `ms4w_MSSQL/Apache/php/php-cgi.exe` |
@@ -52,7 +52,7 @@ PHP 8.3.37 的官方來源、重編流程、部署與防護軟體執行限制見
 | GDAL / OGR | GDAL 2.4.0，released 2018-12-14 | `ms4w_MSSQL/GDAL/` |
 | Python | Python 3.7.8 | `ms4w_MSSQL/python/python.exe` |
 | SQLite CLI | SQLite 3.42.0 | `ms4w_MSSQL/sqlite3_ext/sqlite3.exe` |
-| OpenSSL | OpenSSL 3.5.9 | `ms4w_MSSQL/Apache/bin/openssl.exe` |
+| OpenSSL | OpenSSL 3.5.10 | `ms4w_MSSQL/Apache/bin/openssl.exe` |
 
 這包也包含編譯後的 PHP SQLite / PDO / GeoSQLite 相關 DLL，包含：
 

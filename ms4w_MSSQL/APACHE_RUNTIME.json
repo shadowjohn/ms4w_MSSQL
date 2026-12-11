@@ -1,72 +1,74 @@
 {
   "schemaVersion": 1,
-  "apacheVersion": "2.4.71",
+  "apacheVersion": "2.4.72",
   "architecture": "x64",
   "compiler": "Apache Lounge VS18",
-  "installedAtUtc": "2026-11-13T05:18:43.683164+00:00",
+  "installedAtUtc": "2026-12-11T03:29:13.776516+00:00",
   "officialRuntime": {
-    "url": "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.71-261112-Win64-VS18.zip",
-    "sha256": "44961a929dff16b767b3adbcea55760a942a00239b2891dc55806be34029e1fc",
+    "url": "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.72-261209-Win64-VS18.zip",
+    "sha256": "12940ba85884332b3cbf6c0e3b03dd74819087df6bc42032b4105b7d847c61a2",
     "scope": "Standard Apache bin/modules and vendor notices; existing configuration and GIS extras retained."
   },
   "dependencyOverlays": [],
   "configuration": "Existing Apache configuration, htdocs, MS4W extras, GIS dependencies and PHP are not replaced.",
   "validation": {
     "isolatedChecksPassed": 16,
-    "isolatedReportSha256": "bd15867fc8eb0fcfe410858cc9b3abcf7ffe0206c44c3c5e1abcc7e19ee09f46",
-    "scope": "TLS HTTP/2, parallel requests, Brotli, PHP FastCGI/GIS, MapServer CGI, ModSecurity allow/deny and X-Sendfile. No exploit PoC, live DB or remote deployment.",
+    "isolatedReportSha256": "92ed3d9b4eedda8f94f185d30789dfaad183288c92a47b18b2a44dac7a4bc7ea",
+    "scope": "Loopback TLS HTTP/2, parallel requests, Brotli, PHP FastCGI/GIS, MapServer CGI, ModSecurity allow/deny and X-Sendfile. No exploit PoC, live DB, IIS or remote deployment.",
     "installedChecksPassed": 16,
-    "installedReportSha256": "8c5a38514cb7624524c2235f640f180687ab765039af838101b4c616eede8f55"
+    "installedReportSha256": "5145adee2bfe03f6c0caafa27dddb5248bb3398837cc3122d159c8c5f815ec41",
+    "runtimeSmokeChecksPassed": 8,
+    "runtimeSmokeReportSha256": "29c9a042f7cc517df34d909abba1e74e2e94a21f8f45dd2826ff28164e8ab52b"
   },
   "files": [
     {
       "path": "Apache/bin/ab.exe",
-      "sha256": "8e35ad0fa19a7c5eec7734e579fa6bb00d14d055652c8751f881a2c6dd360d13",
+      "sha256": "4000b378e4391246026d7b855eafc67cdbe5341bba4466e47241857713fb4496",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/abs.exe",
-      "sha256": "7cf2f11a95877a98a603798734cab2c6625892ae8219a62a8aa0b936abb47e41",
+      "sha256": "d0d06fe967c3adb75d7a711f97bf00c14b9cdf141139a8ac0089f48cebe3916f",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/ApacheMonitor.exe",
-      "sha256": "090a7350ace43b8730d1cb521879b9982d8cb0e248644dd7a90bd8537527c034",
+      "sha256": "7550efdc12110f25cc2ab26a427fe84acc6237922de18022afeaa1a01864f4a0",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/apr_crypto_openssl-1.dll",
-      "sha256": "4ccb2d16a4d53fbd861e777d39ae7872d3bf918cc92440928a3e91028d118f16",
+      "sha256": "a9f06c5504f35a386e69643419f02c82503c03cc02927c92e9f7f14853c3e33b",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/apr_dbd_odbc-1.dll",
-      "sha256": "7ee0a48e5f4a614102c0283556f1204f0b28eed7b5f909b67618a969992f0d5f",
+      "sha256": "54264c41cbfe04f200de0714b3dfa802648879c9746c27dc4781be85d2246544",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/apr_ldap-1.dll",
-      "sha256": "be9ee0054968889ef9cf3b95af7bb19a5b3dab9a0a98669e8d7e708b636aaede",
+      "sha256": "32f6bd3a9946b89313cf985d65e922f36333f50aa913d8cec59726e16c2c874d",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/brotli.exe",
-      "sha256": "a23e57af27ae63507c02968814d76a30500675148a0550264163a737219b105f",
+      "sha256": "0797ab9269dc83f1daabf61724f3f1806447e1354f623c38ab24204997cbce0a",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/brotlicommon.dll",
-      "sha256": "e8d7e90cddbc49ce43ad4dd9878b728206827b36d645d5fe259d21d612cd5d60",
+      "sha256": "9d62f90bbc10af1a5e95632d8ff506b4b12631377811e17242154a3fa216e639",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/brotlidec.dll",
-      "sha256": "4400b55ba33e8fa1efbbe9f716bd7d3479919900e49629b80b3a05c68d2fac44",
+      "sha256": "1bec89492309ef3c74a13daec8bcbe30ad55a832048705bcd9883ce0787f4efb",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/brotlienc.dll",
-      "sha256": "150ad5d4097ed44bc53c00d48f040dac6321bf75c6c3980a9b99f9733a0b321f",
+      "sha256": "a097e3c126bae409711010c2b82d8c8ef664f26effd0e1d2b581e2308998756b",
       "source": "ApacheLounge"
     },
     {
@@ -76,12 +78,12 @@
     },
     {
       "path": "Apache/bin/curl-config",
-      "sha256": "8b603cee5c79f7e26d4803ec24277008a127416ae1abc2444b9227183502acc9",
+      "sha256": "8c553ace4ccacbf2e1cb024bfa93623f9121fc9462acb1a38e1eff3eecdceb9d",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/curl.exe",
-      "sha256": "1dc15bc3dcc5983cd3b285bbc8af7d41ce11d8f69def54d8cd151bbc464efbd2",
+      "sha256": "7a3da7fd22846e3b329f52c5029d566652df0398e3a94376a91ffa9d0ee17bc1",
       "source": "ApacheLounge"
     },
     {
@@ -91,97 +93,97 @@
     },
     {
       "path": "Apache/bin/htcacheclean.exe",
-      "sha256": "91875bc46bd147ebbb5cf61cb5b9e3c17065c807eec810ab2005f70ff6a61470",
+      "sha256": "415ebed61bc709046fccacb970cdb79ecd10b067c4906ca9df5e4fce6d6ccd43",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/htdbm.exe",
-      "sha256": "9155a0b5f935794f9a7b2497c24de4b2ecdcf4a52b9757190c1b6155dd1a6382",
+      "sha256": "d7869f277788c54798bed945966176ba87dd5961ead40a1cfd97db3e1427b06a",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/htdigest.exe",
-      "sha256": "5d835d7e709190fff95e01c771518338929f2d6f8cb48e9f001ccb61be8a767b",
+      "sha256": "2d15dbee74a31b46758356d0c7616a209708075c597cb5ebaa70bacfc78b4d68",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/htpasswd.exe",
-      "sha256": "19c8ec4b8d5cac77d693fe26df6ea6f15e178e25c6626888452a2a7c999890a5",
+      "sha256": "cbd5c7d2310de3425f3417eb17b802407963fd7932c268d05c7c8f81a59fba5f",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/httpd.exe",
-      "sha256": "4708bc74f2b394ccc16e8be65db9557197f2256acf96f2405839aae6dea992fe",
+      "sha256": "ad76c7c650e29c5ea12f28cbed74f8fbb68d81e04dac46bad679ca845ecda984",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/httxt2dbm.exe",
-      "sha256": "673d7ff1444471211e4db93c05b29f8cd3ffc044b53f65a85d13cec3c68dfb84",
+      "sha256": "9c354f9346fbd0a613cd7b1eae58f63fe753454ed3135009d0aa6f3b5e04b104",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/jansson.dll",
-      "sha256": "bf58933d719330473974695c437605d22ba3372726801a481bf00aed6a00bcbf",
+      "sha256": "7516960e8fe8422c7692cf6da23989a65b0b1b6d296fc0a0502a8a24ec95c880",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/libapr-1.dll",
-      "sha256": "64209904c53c280b63d82b1e13a5b81a11db3d4854e027f522183544a4849166",
+      "sha256": "51e1831843ab845c4ccf4047ffd919db47be324add99f783a03ce7ad419fe0ab",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/libapriconv-1.dll",
-      "sha256": "84dc46ac5f2acb4cb6e31a68b9f9f68d03c7960c3a0e4b136e6df6ea7ba6b00d",
+      "sha256": "fab4806745ba51688599ca661f3c9d5dbf6f998f8053ec2d9e055165c7ce37ff",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/libaprutil-1.dll",
-      "sha256": "56d0aa9195595156114933fa488ed2eccfe11f649f322812cb1e855300db0733",
+      "sha256": "79d1b4d052ff9783e57828a776c94db97e7b31df8ca2bc85c90fb025cd4a3096",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/libcrypto-3-x64.dll",
-      "sha256": "4015080152ddeac2f2a9f399c49080b97c6c4bb236135d2428f24c9343c0c095",
+      "sha256": "1c5629bf10114abe729b29617a2e779ab2d3d7cfe46ad136ba9fe3e23842bebc",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/libcurl.dll",
-      "sha256": "f5ab6e0cf0f7ae85d8a9b667748d41cdfc27180453bde60000eae285ecd1bb75",
+      "sha256": "08740fa0120463f5ee97ed1ae21153ce74b35aa1b5c6208fafedac8804b48117",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/libexpat.dll",
-      "sha256": "e7a5f1595fe7506d6ed9f3668f64947f15d0c7b141d48ad33645cd702a92c84d",
+      "sha256": "ce005c8fd76cd812b7715a9890f4a3e8561d67659457fa8ac9d9e8351eea1403",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/libhttpd.dll",
-      "sha256": "e45f75689e5a8eb5cf1449cc73ba4e8348df28643423dcd6ba8a79374f3cf41f",
+      "sha256": "5143999b887bb695b455bfe30d5061148fabc625675e67fbeb4719a1c84039c2",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/libssl-3-x64.dll",
-      "sha256": "89990ce559efc9f3805191b9ad5d519e8d29d51f1cb2c4e88167c022913b0fce",
+      "sha256": "91a067d3264d3449f355a94207b2dbcb5afcadfa12fc8443d6e22cef047f84c0",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/libxml2.dll",
-      "sha256": "1d8e76fd5940064919f6a480220d3a1158fe10875fc102841503ebf9096a3c2c",
+      "sha256": "0609a2c9d1522857910fcfe93d582131093509f202dda85aee65015150e5c8f6",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/libz.dll",
-      "sha256": "6e8151c0cdc0bce5fe7149a2c5850f631da28d5c0ec1a06b876101fff801fefe",
+      "sha256": "1164d7e22eb1a49f1aa9361cbb686463ae82449746a21ed0f75bb5a529ab507c",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/logresolve.exe",
-      "sha256": "977df0f6e0ac4bd97c6aa555256e6ddf649d27b54fdd1dbc1da71cbe7c77d5c8",
+      "sha256": "bdbb437174832e2ce1c4cdc06d2861018d1ea36f4e5962abb4eebef2a94593a5",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/lua.exe",
-      "sha256": "034a1091f972d56560c1ce5769c32ff2fd7787c112e02fe4597f1c914b0b38d9",
+      "sha256": "54885df9b6429554f8d984e4529420773a0469c07c5077bf0e57c4dded1c1dcd",
       "source": "ApacheLounge"
     },
     {
@@ -191,37 +193,37 @@
     },
     {
       "path": "Apache/bin/lua55.dll",
-      "sha256": "4cb28a8b9cf349c116d912ad0614efd67ef9cd0e2987b5a196dd34a44f5422c7",
+      "sha256": "689093d38156a40f14c14a7c26ad3de368d0c858d298f8962276d3b4d0fb4525",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/luac.exe",
-      "sha256": "ed17421fd9598983596a041227e1a8dbe0f74dbd7023a1dbccd4b01010ae1bf7",
+      "sha256": "6c2e9ef074c087d57d3ed37a035400b44a1dc32363bea7bdd8aa62545a6a2753",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/nghttp2.dll",
-      "sha256": "3ab75a38a2e833b9bca61ff9d800ba01254c3914b6bccbe454d559ea07d8e460",
+      "sha256": "e424da4c2216b4deaac7ac0ffed3caf39e9e2f91d7145894da09b3d63815212f",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/nghttp3.dll",
-      "sha256": "df5164598bfc881f09eb1a243652f19d6b76bee0e972cb163c1cdc0b7c319e85",
+      "sha256": "00ff30fcce23adad8caed0e3487267cd260e2dd5955023fd5174a48487378418",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/ngtcp2.dll",
-      "sha256": "ab03b948d5dea3d7e28cc732e70b231bd53963ba00f05c3a0cd71f448a89bc24",
+      "sha256": "b0b397f2c1a7732357b3029a274a8251b15e637af43168c0deca57687b3552cc",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/ngtcp2_crypto_ossl.dll",
-      "sha256": "0f5563bdbc1691023bcf86469ef23d5d8744276fc6e996c174be555cd676ba37",
+      "sha256": "b082fc43a0fdbe3258b39b295f6c60ebbe0f8e096028adada63a34d113b4c220",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/openssl.exe",
-      "sha256": "6857573604b41401de4a4d1664391eaf721f9f219d9e0da881ac45199708bbc6",
+      "sha256": "0df0a1214a996a458ddb931ce65f4b49000d92fc7e062ce7d3545ca20a775381",
       "source": "ApacheLounge"
     },
     {
@@ -231,7 +233,7 @@
     },
     {
       "path": "Apache/bin/pcre2-8.dll",
-      "sha256": "dc8b34d800c7cf77784e5e43f37e180119204c02222d1ac6dde9234d3d094c08",
+      "sha256": "fd73eab10df0d7a89408c60c141d62db8475e1b030d1f43737712c94454bee1c",
       "source": "ApacheLounge"
     },
     {
@@ -241,12 +243,12 @@
     },
     {
       "path": "Apache/bin/pcre2-posix.dll",
-      "sha256": "605f307e9012d3a464d4e862592cd44936c1481fae7b77c71c0f0e1c5642b20b",
+      "sha256": "7b0f0c67e0e48123b44e6c1b9193df09110247948f82e42ae574a08c8029d2cc",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/rotatelogs.exe",
-      "sha256": "8d705eeb76d3a001c9c31360334b2bdc1c4d265ecbdb4b0181e8b43c9f4f5334",
+      "sha256": "830812d7c9226f31b3559758865c91793f27e37133b9b1f91dcc198092c17f7e",
       "source": "ApacheLounge"
     },
     {
@@ -256,7 +258,7 @@
     },
     {
       "path": "Apache/bin/WinTTY.exe",
-      "sha256": "46458902dd1485544b94bac8cf2b115f2dede5c80521ed462a95e6ad63abd764",
+      "sha256": "c1d4c8f75772ff1e7b342b52f80d05af5ff99b62d5d52b6467d08e8b74fa6ec1",
       "source": "ApacheLounge"
     },
     {
@@ -266,642 +268,642 @@
     },
     {
       "path": "Apache/bin/xmlcatalog.exe",
-      "sha256": "1ec6a7254ec8aa727babc86aac36555e5d499061b9c6089b964564b73d831f0f",
+      "sha256": "9b658134864b63087bf6754e22f73a4b49f41ea0ff0eb1187ac6cb881ba1ab78",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/xmllint.exe",
-      "sha256": "817d24ee663a4e91e05be92f0c23fd3d4a5a167bc884fd9b10c1b6bcfc3e85af",
+      "sha256": "a2dc06593a2e4a0e9dbcdadb7708173d80f22eba04431f2d1ab9a160d655995f",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/xmlwf.exe",
-      "sha256": "eb5ea01f25afabfaeb81f280f4b41f297f565de55c427db73694b48b8c6a0de7",
+      "sha256": "1394e501555ef97d3c69cc2bbfd76d8e0a28f2bd07aa1c275c3448fb16530d17",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/zstd.dll",
-      "sha256": "a0cb5f61cf08e4d4db9c5db4259441ac5f9de0f6bce9ff58abe1e1ec97199df0",
+      "sha256": "ebc0ca9aba15b805dcf490ede7e967309a9cb02b59e1cc50c6dc408d9e8fd78a",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/bin/zstd.exe",
-      "sha256": "28ae6fb01e7fee7beb12f4d41f5d090cbb7bb042fc4d3eb34a2968696a9e4dba",
+      "sha256": "8442cf032f13f38154d1977940aa194298aa43fb90d2dbe2dbdc4f6ec76e34ca",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_access_compat.so",
-      "sha256": "76a1eed4e26d0bddbce47f544ce69c2d37d7d9a1c8e4b8885930c06539c99d82",
+      "sha256": "42bda20b12c0ce1bc714745617dcea4988b2a97ee20a7122b5b9c64fc33c7ba5",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_actions.so",
-      "sha256": "6639a3f9e1a4e424fc2616910f2a81a2b66c78137e4770eee4418b0e8ff8a9d7",
+      "sha256": "6683b5cb867a6179449085dc387a817ab655c93ce2ce4e87ff2c150a0877ba5f",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_alias.so",
-      "sha256": "5a5203885aee1ddb9aee194e4477e709306b0cab27b51a14581a580c442b8c66",
+      "sha256": "fbfa3caa98c94d8c8b9738f33254709b2440128f3da4d5666746ec24562e341d",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_allowmethods.so",
-      "sha256": "3037230538b40e4156a13b6b349074cd413e6414015e1f3ba61703ea00026185",
+      "sha256": "d0636b8fed5fb4cfbe6ba9c0685f77dfecab25bc0434245dbb8b8b32a554ae19",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_asis.so",
-      "sha256": "7a80162f03aed714282eb2dee5c9ebd97171d680609dc56f96855caaf4bb82b9",
+      "sha256": "da871e3eb66e3ac661eb5de41fd23394cfb709ca4df300565a422b98a9bafb6b",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_auth_basic.so",
-      "sha256": "3a09f780d672b56e161f45f159e14ed2ce0c52e44f3f5ce955b924ddd8d613a8",
+      "sha256": "647d08c75dd737556acc16cf9922c7eead319115f7f2f3cfec4a14df2948c944",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_auth_digest.so",
-      "sha256": "eb5665dcc2cfe0b36e7f00f19d2c9b2729bc3d3b372331ef0b5d5a710e21c88c",
+      "sha256": "4a588e75072e3b1d2c55084cfb6e4ec7ee64410fbcbd033f1507f36751bf74b8",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_auth_form.so",
-      "sha256": "1b7693812ca4475fce8646f2bd46257c6403b929893a2889792cd2101ebea1fb",
+      "sha256": "305bf5c7c309f284860c8f1dd3ca5f5c8fae4ce30f649a3d9e537c1c4f00b9b3",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authn_anon.so",
-      "sha256": "5a056bd9733c418d1095f631245ef4d4a5159da0f75ae53dd384362a271dea77",
+      "sha256": "6625f2389b0b6e766d17e6f517bec20f82454dec5f844ea1607ec08e862a7cf6",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authn_core.so",
-      "sha256": "3c51b3a9ef0b0bf3468ce09bfc5af441defc5d688c7c0879d57a998daaaef894",
+      "sha256": "d0102e5d2e3ebccc0450764bef4db839ad7970ed42aef7f7f358fb584a791198",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authn_dbd.so",
-      "sha256": "60e8a041e00b663c1c7a321d18028801905db27e446eb5440c8eaf3422157736",
+      "sha256": "2396d603486aeff73307beff970015e9012286af50dc7e5ab265645db518a14e",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authn_dbm.so",
-      "sha256": "bb3364e1b775c6efea0bb68758387996a3b666ed2e1475bc5f4e7a31f42f76bb",
+      "sha256": "979c512739624899dfd8e70838eca4b463d18e022c1ae0fd9c8270c8f5fec876",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authn_file.so",
-      "sha256": "12e57eea288dc044a69925f833ca301ef128cb1a684f3570add42c206489777f",
+      "sha256": "ee865285f55199c7deabe37c892c59e95998e15c45e9887c8068c6bf8ef0d6c0",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authn_socache.so",
-      "sha256": "411def3190a22b8d5bd5d2e3de9dc6a7d245b2465dea3e2a5a96372b06884d6e",
+      "sha256": "5eb3795c6de2e569a4fff43538961819b10e3be10876482d65686af756462796",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authnz_fcgi.so",
-      "sha256": "a391f01d6576010e95e7b5e63e3dbc5db814f011e04cd4827b2cb8c53b1cc0cd",
+      "sha256": "f814498e865cc9269a0c6bcda4360e06a20ccb394c8247732505681c27eeacee",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authnz_ldap.so",
-      "sha256": "fa012baeea97fc6af8010c1f7064ef6c430aff4507d02d0cac81a503f16081d3",
+      "sha256": "1f2075de08bf46f2c30f858a879dedf873f355eace11c85c0060e9962b0d8ca7",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authz_core.so",
-      "sha256": "160434f5843cdf3911967da4e5e7e2bb52b391ffb530467627d7e01cf23ff740",
+      "sha256": "5f468c872f1c1f8686c75b9db616602b67ba1e95ad0b9739dc224eaeb5e3793c",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authz_dbd.so",
-      "sha256": "5ae73c8942e53370fdb3eda45ad4eaad204c9a870d32cce47af00411d5819e17",
+      "sha256": "26856e08c40c7e8bba0b0fbfb2f56dcf53e58e07d6d5208e2a656eb794f966a0",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authz_dbm.so",
-      "sha256": "95a748c2e49da8e4b52618c16fb3447aec0877cad3569d23f4111d46cedc8949",
+      "sha256": "ca5239dc1707f2bec88eec7df2c101ca0d74afe5f9a92d1b2e10c62a25febb10",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authz_groupfile.so",
-      "sha256": "cb6338f3bb2f1012ad931002fb1b319b84f0da9ad6037fbad442f2584c920166",
+      "sha256": "59698f0a0092943d763f7de903cccb33813e02f44471f2916b102f79566c3ce0",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authz_host.so",
-      "sha256": "caea5b56e7c185b49816a15919671dcfaad1a4a4c7adb121a2690f721a18b451",
+      "sha256": "cee0cfce397cb2304695bdebd5298cfbf754c4704a8161984cf7b1cf65a23da0",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authz_owner.so",
-      "sha256": "08361c1fbc41859876fe4676204f1fc1cfe3412c1f9de7be6231712935e9ca71",
+      "sha256": "088f6907111b7967399f8e5b361d80431cb0da71aef8e69cbde3b960f1c0ead2",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_authz_user.so",
-      "sha256": "8a2055f5362bb4c229a6dc94460cf8071c0125f204c690520cd87a7c3c887f28",
+      "sha256": "b122c3b9856db884892088991fa69a1a6977751328f12b1db01dcdb32d94dd44",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_autoindex.so",
-      "sha256": "2a703b22698a1c8aeecce6fe8089f6b73379db6e45e18d9b09d544c2d862c72a",
+      "sha256": "ec61a63f1877602ff682bfb5d5e213fd0750b5f3e8e8137b17a8fb4ca67121ae",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_brotli.so",
-      "sha256": "98f6d31e5633539d1a9d2e18aec3e69633391f0ec187bc8c5f1eba5f89f13a7c",
+      "sha256": "5595a01a28382c4f108e9d4c2c0442b4bbd50a0ff05e6ad678cbe6c13d60498d",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_bucketeer.so",
-      "sha256": "0baf55769acba835bc8ca863fe2bf9b84f944a6121323eb6f40e3eccf9842563",
+      "sha256": "66bc88c661bab89567d09c3b2d272e5519118e8a1d0b281dafd41cae8952caf0",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_buffer.so",
-      "sha256": "fbadd8750ef40bf7f685edb379f5757dafc0ebc7c8590a76c4ec9f779817aeee",
+      "sha256": "3c66510240e0d1270ef85555218f12e72a86c167ce373d919d67c9909945d6d0",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_cache.so",
-      "sha256": "3372942ebbab04283133fb46ee285814f98bee10f4d70448c26708be0f8b0072",
+      "sha256": "64d7c8bbd2fd2f995d8be3cc2e02ab2cd0068575b42e2b8f2f0e9961c1eea60c",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_cache_disk.so",
-      "sha256": "2fffb693556c6a430a7e2ceb9a1652215dec29d13badbc2fd6b1ba3765ec4517",
+      "sha256": "76f544274ee5edf6b307dbc0ffbda5a75f7e74c7fdc83699a9db40153e008259",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_cache_socache.so",
-      "sha256": "54dc64f5fe70fe5668f93b76cfa82edde8f4234c94f2769f8cc4874bf3b29465",
+      "sha256": "a77d54b902a291e134fa1ed0def02b1fc7f4740f692b1bf87d7d6f8c3a933e8f",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_case_filter.so",
-      "sha256": "078fd686f02b205946945130f2cd290e92c0d6eb430290f11febdf97b2a29e79",
+      "sha256": "404fb9010f4bf1fbadcd70cf41c74ea05d8e497cbba8923c7e002a203c71538a",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_case_filter_in.so",
-      "sha256": "4be09b1bba1c80ed552741bf0dbcbd3f03325f47043a3c468ebb2f5d817da55a",
+      "sha256": "7e9fcae5c0e386ddae8e4775bb4e33bbd20193a6ff580ecd1e2c0ee5722ece64",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_cern_meta.so",
-      "sha256": "47c269407137ab58d292f0a6499d6fbed6d78eac487d17f9d33224f03affd542",
+      "sha256": "392189ee3ea2caf3c8fb3b8ef8ba5c75c6e392f4b5befab271913436f5a66ae5",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_cgi.so",
-      "sha256": "e22fe0c357a3ea82ab0d22f319a1d8375d87d99a10193ab5a1f2e67b0b31235b",
+      "sha256": "4c0c66a728f266928dfa966dd4db3e3a76efaba9d2a6037d69c22564f34a2684",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_charset_lite.so",
-      "sha256": "71240d345db4c26f41651d9120bca6858b78ff6d1bde7824a8121f10317cb3b4",
+      "sha256": "ffce5333b94faadbe271988c9e79644150840bcec4aff452677b6604aef308a8",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_data.so",
-      "sha256": "1ce5c006fa706022248ebced877d789004fd3a17390ffb12770177c617a9cceb",
+      "sha256": "df5a9aa16440d33a55a832c85acb68601c05870cbc6254c7366e4dca49d3d34f",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_dav.so",
-      "sha256": "20b4f732deadd75a6f35b77ea48c79487671f6ba359b8d31596f6036c72ff922",
+      "sha256": "42fc8bd27cac42ec7a951dfce822934c0ab44c53b33b94a9a179626c2c88a9c8",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_dav_fs.so",
-      "sha256": "e6772591e46ec27760f58fad09704767be99879f60e7b39c10adaf561e9672bb",
+      "sha256": "86d825a95ad19b7e9663799d4cade96bdc53cce5bfc96d33d594b4d97d4ec604",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_dav_lock.so",
-      "sha256": "6a77e0a064668ed449a14525479b4b33a2a10c406e097eb8c0454713e9f87d4b",
+      "sha256": "51beb7cffc42bf4c8701a274c299a3ac328215bf9ea5086aaebda353fe8c7760",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_dbd.so",
-      "sha256": "b84b1c1c6dbd122be8d997300595c05b4cc8c5360da875f534d88278e075f460",
+      "sha256": "41a3f78765b69f00bdede4ec8752ed18a2d625ad216838a00f6c1b574f84716d",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_deflate.so",
-      "sha256": "9d773ee53e4668e049aa46f4393c552e62f35f0202ab57af13823e9f3954929a",
+      "sha256": "7059c1e396caa156d07300d6f1dab0316c3d25ad4df19ee221d168b2342b4f39",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_dialup.so",
-      "sha256": "4e08afdb09c04c1ef2a0a6315cab3cef79c136cfd0d2a307b5664243203b54cc",
+      "sha256": "d8439f09eb9f88e35f9f01123eb8cc92ab0c527996f3ecafdb342dec135fa4d6",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_dir.so",
-      "sha256": "0bbbc2cf64dc4ddd79439fc29e45937939fad41ee4267357849ffb4c09d2c70b",
+      "sha256": "b552b2780f0aec281181f710ab4f94a65d33dc8e6098f496f34e8e31efe085e1",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_dumpio.so",
-      "sha256": "6b5fde1ac908a9616c034f294124f6d6ecbfe205484d4373515503e2cab3d05d",
+      "sha256": "5e0457a9b788e1e42b5834aab8d3d3f3559d5bfe3986a1605b5fc2cbfdfb5a4e",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_echo.so",
-      "sha256": "e838c2545e5447453923a29c40157e4bc82bf15f29405460ed7b8a772974f199",
+      "sha256": "c1c49775a6c0282b5c517102e4062f44cdf16013dbc7a7da42ad5cb0a50d4a14",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_env.so",
-      "sha256": "97aae7e2a33949a91fcc3e84858b0ad7d2c43495083019a74c305de862276243",
+      "sha256": "bf840be8dab3b62b36a3629f35536f73540ea752382e4e332ca05ca5ea7a9fee",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_example_hooks.so",
-      "sha256": "8152d5560116c873d50b8cb28c2db12069437becc6b5e25b1d24d5707784a264",
+      "sha256": "6fc3379258479737227a65b1fc745ce5d15950ca93c41384d279e26fb58830f1",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_example_ipc.so",
-      "sha256": "55d77db430c49dd13525fd62fdf957af760724f5d65bf8d1ce8b7c8d1674b74a",
+      "sha256": "3cca9a587033a0669c07b90e607ca763da43b1d349e2043006cd6bfe2f628dd5",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_expires.so",
-      "sha256": "ea143683dfef382f86eaa6978fb0dd2ae1ffa4cc01cab823bb379429ae6d8e0e",
+      "sha256": "82b5e2d3a69146d8707bda7a4202533d04f019f84900295dd9d4fa2e4f04acd1",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_ext_filter.so",
-      "sha256": "06626ae279484a4a94fa39c38d8ca94fce231611245b5616b1a0c5798a383e8d",
+      "sha256": "fa6eff2cce0c2933ff5800b790a3ed303f74d94391c9ffe5697485be7fd187ed",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_file_cache.so",
-      "sha256": "a1519a82cc961d5dbe9f709de23f3cd9082a64252e54637458916b47bca22cac",
+      "sha256": "7c7ae72761a0f52c362b1c01440a430aaaf46ccaf979ef174116572e72ef8204",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_filter.so",
-      "sha256": "36f31871c64ae1a4a74ad525d91fc5f42bb67317537a2a4cd9202edd782c74fc",
+      "sha256": "d3b97daa993c3b8d0c109a7704fb9e074878cb9b11cd9145491cbe78c0baad10",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_headers.so",
-      "sha256": "60c54c1a4e518842dd853546966ff00687526ae44db6442f563f1d9413db2a10",
+      "sha256": "44523d29767856ff275966e09125d81b66c2351d2974ab2286138a335376048b",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_heartbeat.so",
-      "sha256": "6f286ffbfd3d9e8d4fb2574bd86bd7dfa4759ad3a9444e143ddf9042d65a4f36",
+      "sha256": "e430e4b1ce5a377138575703226e15c71732b215ac0e281a521be7e7f09b4e3d",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_heartmonitor.so",
-      "sha256": "1faf8e67ed3c8dd5601438c1c0bba4d10c3d0eccc5c05da62e632d94411c1e2b",
+      "sha256": "d5152be2a7fad58ead142332952656221f5bd39c02a858c59c255b102cb8f3f6",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_http2.so",
-      "sha256": "8db094567e4b7854ece0595634272d50b9d98c8224d35352c32576951d63bc8d",
+      "sha256": "93c79020d3417f21f0e4cb4911e1f6d75caa2e23384029d7688bf2e3a471cd4a",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_ident.so",
-      "sha256": "4f50752a91dba78635fe1d97903560df77d27a0d0f50a57a4f53451a58fee3d8",
+      "sha256": "f5e99f3b2617ecc391943e6ca0d7052b1bc0d87e0264a2244e7c47d6eb634635",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_imagemap.so",
-      "sha256": "f5a33e0f6faed4157aa681db0401c956c3a80f37ef2856581f81c59e9357bd21",
+      "sha256": "3ac8d343a498978be7d47024d801404befbab3544c11086bd7c5f5b8c7b6aed1",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_include.so",
-      "sha256": "07377d9e96d26fd0f665a840827288fade4d9317482d5ec13a9ab65c31a3aeb5",
+      "sha256": "c5b43ee82eaca31de4108ad5bb1be59dcfa3272d066c2e5791162cf77e3597c4",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_info.so",
-      "sha256": "1a338bc4380be4b983e73728ae019e19e5ded2a5dd0678684e59b03f65cc1358",
+      "sha256": "734aca461173f1c53f7f3afe98f4c9c030cebbc115587fdb377482ec77083bb9",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_isapi.so",
-      "sha256": "dbedf9ee2c9832e7b54d6019abbf3945ba5e202fec7b5d56710733bc397f0f2b",
+      "sha256": "8c5bc6bfa2363376702b5b133a778c059871ad9cde960ee7a2ccec46dda0ad72",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_lbmethod_bybusyness.so",
-      "sha256": "469cca7c142d1fd63d993e8f6c5ec25217eb5b71ef3fe8ab254fe23b5b8cb3e4",
+      "sha256": "f82d2734b868274ab43e4c08285b57a7e4b2ab91d21456b99031014254fa12bd",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_lbmethod_byrequests.so",
-      "sha256": "f992b95f63546240a3a06d5edf583fb3c8b6edfe33d02abf3a8ad16ee51fb52d",
+      "sha256": "a1df560aa5cf3c4b801865339be186129d8b208b9c1ffeb13b70bef5c897c0e1",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_lbmethod_bytraffic.so",
-      "sha256": "009f3df06320bc30480228ce9e680b8b7394dcd6958f87c98b1857bba582b212",
+      "sha256": "3a29fb4506f56e4a58c39b6226f720629a4256a7a82ffa7d0edfd208384c6be3",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_lbmethod_heartbeat.so",
-      "sha256": "d9df865d25e23506107629e03fffbac6be0556be0bcef783ab7827036dbdd923",
+      "sha256": "052537a557bd6c6ee7ad3a97b9a8c0e302363ed14768d86812daf4844d4724f4",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_ldap.so",
-      "sha256": "b0584b6235d42f97a1e2bf8ea3294be300769ab89cd287be2c0fe85a12032e02",
+      "sha256": "02b157755dc409790b9ddf554ba49b07f65d4e28659c1ef1413ca1f51007c30d",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_log_config.so",
-      "sha256": "2d04dd08047aee56e5d7811d6b5c643cff9bdc24be3ca18e468242b8c6c8f39d",
+      "sha256": "a828a2124605a3437ed0d8643c4d44519b2fc049dbed56206876782992c0afbf",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_log_debug.so",
-      "sha256": "bac2cefd79f9bdc0beba7ba3a76fa79a664b7a3620889e863f06a73a2f156b0b",
+      "sha256": "e1fe6dd2850b2e5f45de4db487914427f9a11d772823b346281c63cfe48e9405",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_log_forensic.so",
-      "sha256": "e651ca6792a596860e0a7568c51457b98cef2af32012b715ff22c4ad6f277d7a",
+      "sha256": "aecbfacca14d79ae380c422f3133c2ebb53eb5262e9d1bc2291460b1a9c0f7ae",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_logio.so",
-      "sha256": "83fa80f631e340caa43f4999abe2e058bcaf17b11247681d9f268a7b1e0194ed",
+      "sha256": "c91a6ca5f9d8e9ab6dac2372c888d7f91b8ca469f416cfa4761ac08e1f92b73e",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_lua.so",
-      "sha256": "05c476e5037e1342f04f2f6d689da985d6dcff5187a8115a6a478cd30be20d47",
+      "sha256": "e48609f4669f63d33ee7af444757d738919ed720d1d0a22f1d21b77734096465",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_macro.so",
-      "sha256": "70615f620299d89813db88af94a49c25b4c6f9d8a179e786a4de4418c45af7cb",
+      "sha256": "9b1f97fb2a51a5f8606aed980b4c7b317fdf0bdd8c22b716aedff0073bfe8f1c",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_md.so",
-      "sha256": "349af9798f2070a988ac26598c488e2bb5de80905d67091a03285b11233a1fd0",
+      "sha256": "3e2abcbfdd7cc32c8ad81defba45b9bff7e6f88e27e39b40261155d4ea9df754",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_mime.so",
-      "sha256": "770cf0c864bbca34a390b5f31e2f918de3a14f72647601a939dea63f0727b2c4",
+      "sha256": "e92dff73a2051e7054f2bcb99f4030aacc6a349788c78484d3779341df38c125",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_mime_magic.so",
-      "sha256": "6f52c7243090bcf38e51de272821b95dae4e61dc1bb92e6b8aba52f94e56609f",
+      "sha256": "69fdc84189b1b1421256645dce9b48975cd07ad64bb17a4a8d167a03393279cf",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_negotiation.so",
-      "sha256": "a484a9d435a44955439fe535e3d5cfd40c816224b77bc4a67cf1eef5c67658fe",
+      "sha256": "5e0a685774ccc7c839cbb7d075099402bbad6bf84eb1d7b9fbfbb0c6411ca41b",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_optional_fn_export.so",
-      "sha256": "5f5a99809e3783e0c834fc895bac6be641a96da921344b2f9427a2ef060186ba",
+      "sha256": "9dde2104c4b5dfdfcbc50d79742e4a0b6cf87df905d0afffe0acc28215492720",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_optional_fn_import.so",
-      "sha256": "4a927d19325a2c66caef3f0eaa7c909e4ad334705cc184f2036652e1bc810821",
+      "sha256": "845a49686764cb81ad7e9a75177c520743e2c2fb4291aca1ad24dbd445a7cfe7",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_optional_hook_export.so",
-      "sha256": "7551cd6e04e3ec14a200d2dc116e8a792723adac2ef22e3817d086d5287cc9d5",
+      "sha256": "8c9b76ad4f2796174db8a7678f6ce383e2edc7cd6e83a8eee3db24f592e19660",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_optional_hook_import.so",
-      "sha256": "1e0ce08faa8ff470df4275b1f7799ebd23a0cfcd34bc7a2deab86490e41d47e7",
+      "sha256": "9a7117d892320f2bced16f6a5c7a6641ce9ed0a66dfd44b7cdfd30c850ff4cbe",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_proxy.so",
-      "sha256": "bba19e8209af302f97f5b76357db76f384d552b6b813572bfe43b84b79577256",
+      "sha256": "a9cc41a767ff9e382606b6cc38884345e265cdf353c6f413d03f618645fdae9f",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_proxy_ajp.so",
-      "sha256": "0a2e3f9493df4df214f9733a8c11abb879b287151d95a6a16d52d93fdf692fb3",
+      "sha256": "46f67bb0bd5829d538778a55b7c9b3c35bd392d1603299cc632a671687d81bd9",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_proxy_balancer.so",
-      "sha256": "1a03903c4f739be3184af1b67f4b58eeca8d47721e34325df344e0f9844b6394",
+      "sha256": "b5e4c5fcc5be926eef8b4c188534288c939ffc17ce45f28454714302549e70ac",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_proxy_connect.so",
-      "sha256": "c60029493e900ae39f5ab568713953d661bfce5780fe660b7958b1fc64af14c2",
+      "sha256": "08230c97288ba05a17f0ad424305cac784164155cf92dfd24671d18dd71f8caa",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_proxy_express.so",
-      "sha256": "c32790160a03fc0eb6bab0e4f77de1c0c3915ae28524f34e9fac9c48ec2b8efa",
+      "sha256": "30b0dea9c63a1ac96ae15794691cd9368e5f7cf23f9274b8dca5b23fc7688eef",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_proxy_fcgi.so",
-      "sha256": "5430aabacdc132cb7968911222485a9dbb1b613773f311190d7c4abb632cd6a9",
+      "sha256": "227f26d32154719f9d2b13a0272ab7b24945e2010a522af4b985c1eebf07e1df",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_proxy_ftp.so",
-      "sha256": "08779f9cc642c42418bd8b65aba06ede6325acf04c128f31bf23cf7e8c548c20",
+      "sha256": "9c1c545dcfe5e5fb9ef9337af56dc08f7c96670635b69f944deb9c254d707035",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_proxy_hcheck.so",
-      "sha256": "974013e66fecd88ff1e36b7f2eda68574bc95a1138efadce811cbdfcd283b7c3",
+      "sha256": "4ba111d497793b364024a58224171bc10cb33c2a9e6de0a31dfa54794a4feb4e",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_proxy_html.so",
-      "sha256": "8dc4fa4e25cc1218dbe03205db8da1f115d1fd01523889884d380cbac006b70e",
+      "sha256": "b36a67467c077dc9e6a1ead32aba19b6c32ab5e6408ae7b8c78f6eeb7f2e5035",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_proxy_http.so",
-      "sha256": "2797f33e1dcdaea858a68e8d8fd80e34771b3a93c7bd0a799504deaf59d7019a",
+      "sha256": "a12a2f986b5976712e61a0928357f6d4513f6be7a3cb01b82e9cb32bd91258a6",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_proxy_http2.so",
-      "sha256": "7d4ac1eb43c75deeb458b00dd2d4c8bcf0f98a89de6a2ea6b3695792585a5797",
+      "sha256": "632afbe6b08007bb2b77b46031201464f00b2830ac027f208ed5ac672e458965",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_proxy_scgi.so",
-      "sha256": "85b0cc9444186e8370be09321f48276a675e9e7e7e8c0c7303f52272ce5cf20a",
+      "sha256": "0d947ec0082dfa5440dab842cfa4764db9ca5aa47f95db9ce90f6a047cad79fc",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_proxy_uwsgi.so",
-      "sha256": "395f9d38816a2dfde99b0007115ff29132cf302fdeb1d5c4738d49f61f55a344",
+      "sha256": "54a12551a5c26fbbb4b246c47d95401d115b0e7a0c6666fd5ca71540ba1cee07",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_proxy_wstunnel.so",
-      "sha256": "91e175d8d7bf71386747c931343d94d3f775584943c97e609666e8f85ad47d21",
+      "sha256": "7ec0a12bdc1243ea87686d886fc0c2f8cb934d6a0677b6826245da51103f89ea",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_ratelimit.so",
-      "sha256": "b11cd8d573229e1830167abdba04dae56f78a852dbc8af084e2531ec083a98de",
+      "sha256": "31299d7cb2c1d8775580f87d367541d14a10d637ca4df6b47fbb5ac8bf4b74a2",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_reflector.so",
-      "sha256": "2976292d3aa2f355e641b64b7994df99ab564a253e3868cc46c94b508dd03e7f",
+      "sha256": "b7c125eda05c91874e556127c597a7223ffb2c70af703ab6ccbb6c3de82820df",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_remoteip.so",
-      "sha256": "6562628b1961ec19d0d46079026e7923b1143f943c70c923a2e076a717b6c96a",
+      "sha256": "19a2428789f2a4d185690430efaf8e5d7981c60b955f526089b86fd4ae422fe5",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_reqtimeout.so",
-      "sha256": "dd544c3e62a310e579e804bce14ecf18180c187bb8098e36ce907411c0e3f158",
+      "sha256": "c1d36e41b2b70dbaed65c916ee784adb9a2655f20d9b868d3f25af9bc8d63e5a",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_request.so",
-      "sha256": "454bc8c38c6563260e6aa5030a855399cecf81a92386eead73a9664d6101f5aa",
+      "sha256": "f0344b95a28074b550a8b31d1cfc55b867d6fca006a53dfd12600bd54ed64496",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_rewrite.so",
-      "sha256": "a9bb91ed6fee0409ff08d75119964aff8e5f6797add4bf10224e6a7d9cba3474",
+      "sha256": "3bdde0c91fa059e1c2f2460200215ec5aa216a1123805c3258265484509a1c96",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_sed.so",
-      "sha256": "e1b8e250738e29060915c927462e670e186a05a9b8e7ff8d06d9e5f7c09c8a9c",
+      "sha256": "a0e590b74b28eb5500cce1b18d7514adef550c5fd48005adaf3d878def3ae114",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_session.so",
-      "sha256": "4ee6cf84ad4663025f72440f7ddca25cb325d44d57a26f3c1dbb6923a74d9aed",
+      "sha256": "ddfbed56c6b2f53e5b9b2637bf5451b83b50a609a6b46d02051431cfea5bcba9",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_session_cookie.so",
-      "sha256": "1d641eb9fd416113ba44f9a58990a30ee529bcdd5596996412dc375a150038ae",
+      "sha256": "f65968cc13a5982ffee4c15cf06f79c583c2924f1fdf6c2e3abddc8fcb462694",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_session_crypto.so",
-      "sha256": "d80ec16c265fb3f6d20c3be0ea7032990b58de010d30cab2dceaaa41151588f5",
+      "sha256": "285de73350190b461503d95a50b804144eefc9445f0df6dca735e8c1050c6d9f",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_session_dbd.so",
-      "sha256": "a7df125d94702be054bb498e8cdc29243b7c0d0873d7b4a8ddd3438b3d2bca8b",
+      "sha256": "225dd04e302fc5fc58b7028c77a434563761453fd13882b721d53d9abbc715f3",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_setenvif.so",
-      "sha256": "c91fa83dd77be201df0077936e4ac8d71ff279188135cd4ea7ba706e6d0dc820",
+      "sha256": "ad6d4a5930111847844f37eaf99cc6d872ed29b48d77da57b0faedb326f217c1",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_slotmem_plain.so",
-      "sha256": "306fa3246414f89b9f2e055f7b7fa247b8a981fd346e48ded2448f89ecb9cb5d",
+      "sha256": "0535211f147f2e5553ef73ac4df3a5e9d2f49f4e71173733b47988ed328847c4",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_slotmem_shm.so",
-      "sha256": "7db5144e684f7660b5960a2f90bf1c1abd3e0be845b59cf18a1ee6d79c27cf3f",
+      "sha256": "5e50b134b3576754f2a3eeeed1546f079b9283adfdefe8810f846442249b1a08",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_socache_dbm.so",
-      "sha256": "7df711899d4b20de61a056a64f75cb2c41faa0a1db10248ea45b180831de6715",
+      "sha256": "457d3b7b24307702855a8de82c655dd763170a8b7a881e376dbff4c91269120c",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_socache_memcache.so",
-      "sha256": "7c300b2b39fd50f86a7de7822fe08eb81957b9c06daa6101779192dc5076caa4",
+      "sha256": "28343f61ba1b10fe233c18ed408350d2d5f640d9cfd86c169d9c6b85362344d3",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_socache_redis.so",
-      "sha256": "2f561e75a6d45cc9dc8c3c69e1b8f012a1a37ab759872931c9723d0b484da3bb",
+      "sha256": "f8f3c9a7895bcf8f0725d35a0b4661a701fb6a1e1979e01473bfaf68764c36d2",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_socache_shmcb.so",
-      "sha256": "8e16dd31e161233c6053b6d35e6ea8d7fc297d51044294f6cf5cf743b3dbd30c",
+      "sha256": "7765782ac3e6ecc5995235b761f6b4ee23d89d47ca45f184bf1f68d44c6087a2",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_speling.so",
-      "sha256": "0b99875163e9f10a0406f9649da5dd18251adc71d8e66310848f78574f8ad974",
+      "sha256": "6ccad067564f2d0dedcbf2216cfa0a58295c0460176f2642009bf1c6761b34dc",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_ssl.so",
-      "sha256": "c883376f433e51c253e189cfbd1452f05119f177a4a03dc783a0380cd94aff78",
+      "sha256": "09367f4d98a3852fed6d3888b7e9cc5b03f43d312184da4c68f9ce1ce5d6e722",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_status.so",
-      "sha256": "7a2d6acf7b198ee30e0bcd4ad83659a880f621f9b630318957586bec4903abb4",
+      "sha256": "5d8a8c0bbfa71989bf83c27fe9ad35bf56fb2e1353c526a747cc7f52a62149ca",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_substitute.so",
-      "sha256": "5c46342180d5b4d01a908118bdc4a07063864a63ba371abd0426c04d201ee76b",
+      "sha256": "cc511d5f57ddb0cd3d046a461ec94b63a13907e8739da8ce60c3f5dad919be5f",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_unique_id.so",
-      "sha256": "901e956971317422ebe3386109fb3d06d322aee023931cdd85c438922d250065",
+      "sha256": "1f77be7b085180017236d814177cf5db1ee21d0dade4acd5ea828fc4f92f9dfe",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_userdir.so",
-      "sha256": "489b0e7e2e1ed0d155cfa434d591a55e9419b8a7a9143074454ce19996b8a48e",
+      "sha256": "6761f040d02138b637f6767e6c6292764539d01a9222ece56d1cd76771bf4c1b",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_usertrack.so",
-      "sha256": "756b0f6baab1005e7c712ef74cb17c6a035cf63041f48f41dbdd1d2eac52f898",
+      "sha256": "ac191306c3a0cca8b3e4c14d122186983fd5b4146d5c0f4cc7e78a2ca398259e",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_version.so",
-      "sha256": "79dcb6bbd89db3bb963bb92ffa4cfcdbd275295998dec33c3ca81fdd40ca8067",
+      "sha256": "f35ac05544d87b2dbb0a053d4bf7e082f5b1f1c15dd348e99918fa675365826f",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_vhost_alias.so",
-      "sha256": "1f6796b9049fb6f82b15498c89fdeb91153abca224f74d2fb95db83755eb054f",
+      "sha256": "5553e13c6ec4b623e987bac524400f00d69d35a25db88a8a09239c1458ad456e",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_watchdog.so",
-      "sha256": "a25d01d40518f2ae423ab3ece142463a608f4e903fbca88ab908f56aa9687e2b",
+      "sha256": "104943e1f47c61e4701dae86163000cc581ad47ba1649145fbebe6452ee70c3f",
       "source": "ApacheLounge"
     },
     {
       "path": "Apache/modules/mod_xml2enc.so",
-      "sha256": "1c999e7c943010d9bbd05cc21e173fefbd7c83cb10b6a3daf50fa91a149812e0",
+      "sha256": "76be6669abbd00d1a4115332a46c5f2e6c2e063aa4c670ce049f9d1bec60e06c",
       "source": "ApacheLounge"
     },
     {
@@ -911,7 +913,7 @@
     },
     {
       "path": "Apache/modules/mod_security2.so",
-      "sha256": "770a9b9e1e369d0530f7c32a5a613e49eaab4d6b4cbbb0c5652d4e3f6a3f7ed5",
+      "sha256": "db0fe1e42ba441ad9fca9bb37df634465187a6bed178cef60854d729c4a0bfcb",
       "source": "ApacheLounge-ModSecurity"
     },
     {
@@ -971,19 +973,38 @@
     }
   ],
   "dependencies": {
-    "openssl": "3.5.9",
+    "openssl": "3.5.10",
     "curl": "8.23.0",
     "nghttp2": "1.71.0",
     "zlib": "1.4",
     "brotli": "1.2.1",
     "pcre2": "10.49",
     "libxml2": "2.15.4",
-    "expat": "2.10.0"
+    "expat": "2.11.0",
+    "apr": "1.7.6",
+    "aprUtil": "1.6.6",
+    "aprIconv": "1.2.2",
+    "jansson": "2.15.1",
+    "zstd": "1.6.0",
+    "lua": "5.5.1",
+    "nghttp3": "1.19.0",
+    "ngtcp2": "1.26.0"
   },
   "securityFixes": [
-    "CVE-2026-119618",
-    "CVE-2026-106023",
-    "CVE-2026-109163"
+    "CVE-2026-137827",
+    "CVE-2026-121991",
+    "CVE-2026-130807",
+    "CVE-2026-138782",
+    "CVE-2026-141404",
+    "CVE-2026-106165",
+    "CVE-2026-128881",
+    "CVE-2026-136280",
+    "CVE-2026-137884",
+    "CVE-2026-58577",
+    "CVE-2026-130902",
+    "CVE-2026-135118",
+    "CVE-2026-138785",
+    "CVE-2026-140065"
   ],
   "extraModules": [
     {
@@ -999,8 +1020,10 @@
       "version": "2.9.15",
       "compiler": "Apache Lounge VS18",
       "url": "https://www.apachelounge.com/download/VS18/modules/mod_security-2.9.15-win64-VS18.zip",
-      "sha256": "c08877f5686cf4187ac2205eeff44835465413dd4226298757ba60cf6fc7009c",
-      "verification": "HTTPS vendor download; locally computed SHA-256; no vendor checksum supplied on download page."
+      "sha256": "14b98be47604d760065e031f7059691aadd0dadadf8034100b560cb042c54c85",
+      "verification": "HTTPS vendor download; locally computed SHA-256; no vendor checksum supplied on download page.",
+      "buildDate": "2026-12-05",
+      "buildNotes": "Apache Lounge dependency rebuild; REQUEST_EARLY enabled per vendor announcement."
     },
     {
       "name": "mod_xsendfile",
