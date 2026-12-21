@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "phpVersion": "8.3.37",
+  "phpVersion": "8.3.38",
   "architecture": "x64",
   "threadSafety": "TS",
   "extensionBuild": "API20230831,TS,VS16",
   "officialRuntime": {
-    "url": "https://downloads.php.net/~windows/releases/php-8.3.37-Win32-vs16-x64.zip",
-    "sha256": "07984bdcfd4391888954c2e73b1cf2c0d403cfa5fd8cb32ad60ddcd854c6b7de"
+    "url": "https://downloads.php.net/~windows/releases/php-8.3.38-Win32-vs16-x64.zip",
+    "sha256": "302f54e27d56df546f88ed684263d0197a5c2aa091fa09499125058a06d047a7"
   },
   "customExtensions": {
-    "phpSourceUrl": "https://downloads.php.net/~windows/releases/php-8.3.37-src.zip",
-    "phpSourceSha256": "10dbc26beedd10c039f8a4232183166161aa93a9f49a8eac2e0a23cfb0ef3691",
-    "develUrl": "https://downloads.php.net/~windows/releases/php-devel-pack-8.3.37-Win32-vs16-x64.zip",
-    "develSha256": "8f75d8a9be8eb75701951eb91b420664e1372c862c6212129d59d58480250901",
+    "phpSourceUrl": "https://downloads.php.net/~windows/releases/php-8.3.38-src.zip",
+    "phpSourceSha256": "7dab93e1e3e7ad1a650e5ac48c72eab28ed72d6dfd56aae8289c0fdf819827bc",
+    "develUrl": "https://downloads.php.net/~windows/releases/php-devel-pack-8.3.38-Win32-vs16-x64.zip",
+    "develSha256": "e5c53a3df9a7f1d13d043ba0ede4ee05c909ea6a15d9b00c6f33c58b91f8b8be",
     "sqliteVersion": "3.54.1",
     "sqliteUrl": "https://www.sqlite.org/2026/sqlite-amalgamation-3540100.zip",
     "sqliteSha3_256": "92281c86e2957f9b9305890f9ac04204caa7b677cc868dc326d942689df28e30",
@@ -25,8 +25,8 @@
     "signatureStatus": "NotSigned",
     "sqliteLinkage": "static",
     "pdoPatch": "sqlite3_enable_load_extension(H->db, 1) after successful database open",
-    "phpVersion": "8.3.37",
-    "buildVersionArgument": "-PhpVersion 8.3.37"
+    "phpVersion": "8.3.38",
+    "buildVersionArgument": "-PhpVersion 8.3.38"
   },
   "retainedSqlsrvVersion": "5.12.0+17729",
   "configuration": "Existing php.ini and Apache configuration are retained; not covered by payload replacement.",
@@ -41,167 +41,167 @@
     },
     {
       "path": "Apache/php/deplister.exe",
-      "sha256": "d6f64632a17b24f0a60250102f20f4a1f5c346c92a7fc8bf86c524c2301b7446"
+      "sha256": "734a0320c668a9b9c50b5c7868b13b3bf63ba810bf6bb24030637adc661e8184"
     },
     {
       "path": "Apache/php/dev/php8ts.lib",
-      "sha256": "a474648e73217d6dff08469534411eb140cb0cda323a87646054fc2c573beb51"
+      "sha256": "8b27115a2866448da5b5d7d94d16af0284ed7c742156462cdb24126368ad67fc"
     },
     {
       "path": "Apache/php/ext/php_bz2.dll",
-      "sha256": "eaaed4df5c4332499f7021d65a4d0dd5b1ae7c4447b98977ecd3a2539f3ec6d1"
+      "sha256": "1956062103c409d4c75d9f23e22bb621014c58bae1a4853904ceeb8f5ba589dc"
     },
     {
       "path": "Apache/php/ext/php_com_dotnet.dll",
-      "sha256": "a803f198fd653b019ba419020d8adeeeb46c39487ea2c164ead3a0bdf686fb25"
+      "sha256": "4f5d0a1c58639b214ca427c34746f53da310550ba064b120a04d17c51628da5c"
     },
     {
       "path": "Apache/php/ext/php_curl.dll",
-      "sha256": "8c53e863543e61458993931c02206308472651fa4f2b43292523fed8a7a9e43c"
+      "sha256": "949600438fc5a936993d80d7e3da0327d6f8c596c01f90fd41e1b441b8dcebc8"
     },
     {
       "path": "Apache/php/ext/php_dba.dll",
-      "sha256": "26a13b53da6e34a55d213a8aead8c441fbbd1f02662fbbcccb079f1e23fc7f92"
+      "sha256": "e4506358558b01de69244f2523b7dc37069c4092e1670a0499c699f86aef2929"
     },
     {
       "path": "Apache/php/ext/php_dl_test.dll",
-      "sha256": "534cb42311b10d236306fc16c49f9da6872d77e3ee038d3f0d3f2d55cd42e48e"
+      "sha256": "4992e3cee33d60e903801079e5919ff1dc9c2b979492a3ac47c2a68e2906bc3a"
     },
     {
       "path": "Apache/php/ext/php_enchant.dll",
-      "sha256": "6f0603a57a6d26ebacec7e06a816aa59132751fad900f72ca057f39a6840f551"
+      "sha256": "2bca2d06a87d2f5c41b512b62bc29be447823c27d70b52d43b11d8ae4b6a2857"
     },
     {
       "path": "Apache/php/ext/php_exif.dll",
-      "sha256": "d9643da35eabb32fac99df6468599c7461e7dc3947ba3febe83f4023b39f5e3c"
+      "sha256": "998f59ccdc786d68076e39dae2a7351e5935ecbc71353bda318544232d87a20d"
     },
     {
       "path": "Apache/php/ext/php_ffi.dll",
-      "sha256": "f530f6a6244ca3862c5bd1166f80aea9bd67c561c3f5b21c68b076e4716b402c"
+      "sha256": "99f11c4e3074dd958608b492352c37aaff59a2a0123d69fb03e1b379bda0d7ff"
     },
     {
       "path": "Apache/php/ext/php_fileinfo.dll",
-      "sha256": "4197495a4a07195169e2d25f3ff45ede3e50e46ed549046c74b67f6a718af030"
+      "sha256": "911f26728f5f4b94461ad40b9b619a674023b078d8cdf988e427e8871354810d"
     },
     {
       "path": "Apache/php/ext/php_ftp.dll",
-      "sha256": "6c224040f88b45270a146bfab83dbf662e0d6047589d4c283e94bc42ee8ed8b4"
+      "sha256": "091950d8ddae5676b95c9dc99c4568434df989876152c2cfadc6bb52797f0363"
     },
     {
       "path": "Apache/php/ext/php_gd.dll",
-      "sha256": "f7327c4ae61594695ac6c5c5b983773a53c33e321658e0da1c7eab0184df7875"
+      "sha256": "028fe7718e0a029bbb40244e6acf67afd9a72f20470245e74f3d73e641cbc9b0"
     },
     {
       "path": "Apache/php/ext/php_gettext.dll",
-      "sha256": "6ee58c57f5d73a68386f891c8c8e4ede7c8f3f2b72ac06f22009edf2379b26af"
+      "sha256": "c7f6e32b14ecfa8622fe62d7f1ea6a6dbdfafbdc04bbf103e2e98f80c4666be5"
     },
     {
       "path": "Apache/php/ext/php_gmp.dll",
-      "sha256": "3c82533978fbbb381a295917c01f2f935ee4873820d1181413ae71d8c8b41748"
+      "sha256": "651d03a5fcb1ee7d15af8c567ee0fb2feac77ac9174a527d9676b8751dfedbeb"
     },
     {
       "path": "Apache/php/ext/php_imap.dll",
-      "sha256": "999d00c06f1fd630e31dd644130565393561b5b17ae3bcf3471576f26e429e1e"
+      "sha256": "57637432de1ec1e84dfc8e83d00bc8e4d8a4d69fce7569791138c3c13ba9acca"
     },
     {
       "path": "Apache/php/ext/php_intl.dll",
-      "sha256": "c38ae2cfa4905d327ab813a1e2d3538bdf031d44205c0ee7a51f7cbfaad164aa"
+      "sha256": "1ad01fd928802bb555ada2e9569145da89bbe71e88c7352e711defc034dd246e"
     },
     {
       "path": "Apache/php/ext/php_ldap.dll",
-      "sha256": "3194f6f0a342f80dbd59a00b513191132cd23259171624f9c5b26d5ef37692b7"
+      "sha256": "432ac799c09058fe94e78a55c8e8f120da2c43fb48b036118608706b264ede4d"
     },
     {
       "path": "Apache/php/ext/php_mbstring.dll",
-      "sha256": "fe0a621ce527be1c480feb711a95640f4474d87394f97f6300ab47feb433e927"
+      "sha256": "b199936a373a628baf751d656d05b4c11ed7401f4d57c707cb928a23289d0297"
     },
     {
       "path": "Apache/php/ext/php_mysqli.dll",
-      "sha256": "4908bbee27dd08c653d8a1bd7f5c883ffa33c4ede625fefe67e2df1f7ffe63f0"
+      "sha256": "fc7b38ae378a9473945589151001d871d94e0f93a5e519d0aeccbe3953cad3f9"
     },
     {
       "path": "Apache/php/ext/php_odbc.dll",
-      "sha256": "53a4ad3ef81b22fd39d7e3ccb38168c28a71f3a1f75f67ff3b7d2310abeacb70"
+      "sha256": "5b41c1648e7b46431bac855e66cdf20ab97cd27ea16d17dee123cd8508fc88c5"
     },
     {
       "path": "Apache/php/ext/php_opcache.dll",
-      "sha256": "1387da89632d7d8d2491c01f8657c3d930ab9a5f34e99708bb5a4c45c0089097"
+      "sha256": "0bc80f2fb20b1b10a86936edf5d1b6665033c8ea727eeb7c210356d2ad5f2be9"
     },
     {
       "path": "Apache/php/ext/php_openssl.dll",
-      "sha256": "78c29efcf0920d45563c1be5901179c5be81a0ac5736bca1475768f3f79114b6"
+      "sha256": "e1902cdc4fcb72a0e1e18c1e33128485b768f2089e2b33113fcad9d52902f20a"
     },
     {
       "path": "Apache/php/ext/php_pdo_firebird.dll",
-      "sha256": "9eb0f75c41f9c310b374a8d19637823f9cba59d12cda73c47fcef9dedf98a8f6"
+      "sha256": "c39dca95b578e242ed84e0ef7f9ab29e99367aca6be38f37bacc3f1c4f62538d"
     },
     {
       "path": "Apache/php/ext/php_pdo_mysql.dll",
-      "sha256": "7747f099b36dc08d2c2c15d1b7d2f6d907d1c38065a4d9c6b3ad7fad8e8583ff"
+      "sha256": "c4c5f9a4a9efadbfa549f7dedb10eaa64442807eb866c07643e5dbec22946b82"
     },
     {
       "path": "Apache/php/ext/php_pdo_odbc.dll",
-      "sha256": "814b94d6c29ca7777adc496b2f7f69a122bcfd827301c768e2dbaa3a62be5b69"
+      "sha256": "adb8ff9f80f7b0a431517a0fa9a11e778dd0044a46bfacccc1d1d07d7f3aa5f3"
     },
     {
       "path": "Apache/php/ext/php_pdo_pgsql.dll",
-      "sha256": "e4170f0bd628288bf1ec18b7684d00897378a4fc0528a78e0d0758a36eb0d367"
+      "sha256": "f51fec0b934ca7f1e1d627bbffaa1a98184e6d127b66d93240f22d92a1d385a7"
     },
     {
       "path": "Apache/php/ext/php_pdo_sqlite.dll",
-      "sha256": "ffc17fedc91fcb294c0dedb6c425f04db119ea5bd909436cd447486b1c9b6c40"
+      "sha256": "066336dd94b95be3feeafad6a85132dd4482533e220c62f798b38d68d55eaf29"
     },
     {
       "path": "Apache/php/ext/php_pgsql.dll",
-      "sha256": "1e7a4b087b966f3907f72f88e958b7168e06f50d27daefe8c4fa10d26da5a898"
+      "sha256": "ad0bbd4aee9df0b82837564ca2146a0b006ce55a631f7e3495f621a1cec7e208"
     },
     {
       "path": "Apache/php/ext/php_shmop.dll",
-      "sha256": "c6d55064f9d471bc5c8eeb188ea7a52b1863fdeb5f7c0b4558ec3599d469f8e0"
+      "sha256": "c7553209b4e738846554ce33360e22dff8d84297df5a829e65823f5b33518fae"
     },
     {
       "path": "Apache/php/ext/php_snmp.dll",
-      "sha256": "9a48991c9819636204d91ff0eb6c6eed21a808f916eeb3065fa2eecd1fb7de83"
+      "sha256": "9d84cd0f5868e5aa986c1447d29154ec245f9db668b959c31505f28679f4e301"
     },
     {
       "path": "Apache/php/ext/php_soap.dll",
-      "sha256": "d88a3f555d5de829cfc5f2973218ea16289360d02c82a67634695889086f386b"
+      "sha256": "37959691b96b4aaad81c1f882d2c387390442997ddfcc2a9d902a2ad0647a25c"
     },
     {
       "path": "Apache/php/ext/php_sockets.dll",
-      "sha256": "d5e28a30adbbf16d06e734303880055f3421b814a38e452e496e5d822af68185"
+      "sha256": "e6cb322e3dc450dc2fc730484163fde2a913361c6fa5da5f9e6550c0cc16202f"
     },
     {
       "path": "Apache/php/ext/php_sodium.dll",
-      "sha256": "f527452764fbc7859018a59827b12000d9171e7b935c2e137df00fabdd1860d5"
+      "sha256": "fcee85dd34481b784563843b3454ef383948cd0a1806637b1dcce9f85d5d1a87"
     },
     {
       "path": "Apache/php/ext/php_sqlite3.dll",
-      "sha256": "3eb0e0aebb37c84b8f5657ce85fc4ef9430ef67d045fbd8e9f936a7329c9a213"
+      "sha256": "370599873b557681f02f7c3602d5401101db25b527d83ef2ef6299aed544f6d1"
     },
     {
       "path": "Apache/php/ext/php_sysvshm.dll",
-      "sha256": "a23604b3cc0658a331e2d88bf0f4eae880d07a9c07b382a6c1eda045bedeb922"
+      "sha256": "0616e754b3a8f6a07e2694b0d8a72cd856979ad80ee3671257b5d772a0944692"
     },
     {
       "path": "Apache/php/ext/php_tidy.dll",
-      "sha256": "52605f1cda6bf24b8dd6cd95841e8c9c5749798b55d621edff5efbf2eeb57cc7"
+      "sha256": "432c28432c93c98359edb1bfd984febe83e9405423bcbd502bac35d77eca6431"
     },
     {
       "path": "Apache/php/ext/php_xsl.dll",
-      "sha256": "a8152606709633fbb7d617532b1e14b9b3d01b8a06072f22a6a92089872b2f9a"
+      "sha256": "f7ff7f3fc7e4a598198761201228500003696f7bbb073c7ef277a049f85013d0"
     },
     {
       "path": "Apache/php/ext/php_zend_test.dll",
-      "sha256": "ba5126e2d2d2b2920b799bfa4a858995570cd4529c4f7e2665abe9ca3906ad74"
+      "sha256": "b8d11ec45177e4b5035237db6972f4f30836dc275770fd911473f0e4ad34edce"
     },
     {
       "path": "Apache/php/ext/php_zip.dll",
-      "sha256": "d0baec7b061e70024e9382fd174f03cb3ca9bf84faa30ecfa241c680ebc8b07e"
+      "sha256": "b5f62d687fcff3cd0db0f9150349b7e782c2658e04fa4e929ae088958dbbc9b9"
     },
     {
       "path": "Apache/php/extras/ssl/legacy.dll",
-      "sha256": "00b02ddf8be6fefd2f01023e79dfc97241bfe090149e2890d3d504c44f8f9df2"
+      "sha256": "7ae218fc54ef4da784fef2c0d84d264fb69cd337af1fd01ca8614d6b9158f48d"
     },
     {
       "path": "Apache/php/extras/ssl/openssl.cnf",
@@ -209,15 +209,15 @@
     },
     {
       "path": "Apache/php/glib-2.dll",
-      "sha256": "69aa9c27ddaa7ebb9d1b9e3090b5db035093326088ae7fcb3356dc8c04449364"
+      "sha256": "32c41f958cc757aa3da4fa1e736d93c9de94e65cda7302f79b6303565342882e"
     },
     {
       "path": "Apache/php/gmodule-2.dll",
-      "sha256": "a680b7d948dbf45841dbd21d30a4305e620355ae65e4d80a789d515855524e0c"
+      "sha256": "c5bd28e376b9fcdc6b28efc432e8ec831c9368ddc6f99e45f8a08593b9219a23"
     },
     {
       "path": "Apache/php/gobject-2.dll",
-      "sha256": "282535b201ffc27ba62e0082936d19cc07b134906dd9e61341865ebb6a61efe7"
+      "sha256": "948c6b7976a47a42f718226d2287d48d3dc8fde34f05d6445e11d14908c3bfbd"
     },
     {
       "path": "Apache/php/icudt72.dll",
@@ -237,23 +237,23 @@
     },
     {
       "path": "Apache/php/lib/enchant/libenchant2_hunspell.dll",
-      "sha256": "9dd689c6781cbccf1e5fd02135cae280020ad1bfacbfdeb200c33c6a814c30b0"
+      "sha256": "e16ef35c35f4fceb09f2b9dc5f7bed69b5592ef7cca59ede0d4150e5ab266244"
     },
     {
       "path": "Apache/php/libcrypto-3-x64.dll",
-      "sha256": "c3586951c3170967cfd9ca93b86b0e51a289d2c680d0b2556377252374e3c73b"
+      "sha256": "c38b4353ccc80a8ce0f847847976a8240b1336baecbcad2ddc56d9d1374c0a07"
     },
     {
       "path": "Apache/php/libenchant2.dll",
-      "sha256": "a59050d96faaf3a9820cf3f6c05707460ac23a2e09f877f767e9171834434b2d"
+      "sha256": "f9155b84d0a206a7dc2313b86e8decbc120c95f56711bfa7307549ac8ebc3131"
     },
     {
       "path": "Apache/php/libpq.dll",
-      "sha256": "ee7f862843fd60b5f308c426ca9131068b50b7e0fc889af6f5317652374e0753"
+      "sha256": "fd4e6c3ba0e86262c4b6b3bbd85be2d0ee9396129ca3801136d9bbdebc919947"
     },
     {
       "path": "Apache/php/libsasl.dll",
-      "sha256": "f7de63e4b0fe76d56d535e94197374f14a8839576d7c6d369095b92988bd8133"
+      "sha256": "2cff4b2fd523f4c45fb6fa42791244396fb958122df80fef3c2cd9129113415c"
     },
     {
       "path": "Apache/php/libsodium.dll",
@@ -265,11 +265,11 @@
     },
     {
       "path": "Apache/php/libssh2.dll",
-      "sha256": "b4e06cfa14dea7b40112a8771e2e771da9b210c44037e3a12ecad716815249df"
+      "sha256": "d31e49fa39d481af5662baae7fafc7509ecbc4582d4f9f01ea5a6e7cf22b3705"
     },
     {
       "path": "Apache/php/libssl-3-x64.dll",
-      "sha256": "ead4db5a9657864e46f5985762240bf086e69d30647bab6de425b98309153fa7"
+      "sha256": "5b3cfbc67e053751913a5b8818ca1325b8d325235841332ce1a229684cf7ecdd"
     },
     {
       "path": "Apache/php/license.txt",
@@ -277,11 +277,11 @@
     },
     {
       "path": "Apache/php/news.txt",
-      "sha256": "a4f6d5e1fe41e1bc4134ebc647f03aa768516d745e6a8a09e5c3b07cda7ab954"
+      "sha256": "15d0b79b922b48b220ebc18351d4186cf2d8dfee24b3941805ff80afd9637d6c"
     },
     {
       "path": "Apache/php/nghttp2.dll",
-      "sha256": "8cb98299be75bdafda5902093ad1accce103d5149c404c3883fe826af5f88399"
+      "sha256": "19c85435516112c0b1bbe1efb6e17979787733e4aa37310158110a1e71bb2d3b"
     },
     {
       "path": "Apache/php/phar.phar.bat",
@@ -289,47 +289,47 @@
     },
     {
       "path": "Apache/php/pharcommand.phar",
-      "sha256": "bf0a10c40ba9a0f0a5b4fe2a42098911e920a5831512509811c7a1be11d4a1bd"
+      "sha256": "3e10da41f622b88824ab49fa041dc93e35e19255f5d57e296aef5b38265f3934"
     },
     {
       "path": "Apache/php/php-cgi.exe",
-      "sha256": "7112c040ddfcb8e15ef46ec91ab20612e97399fc690d5f7af6a5f847e94828c6"
+      "sha256": "85f9bb188e5653b5f2fbd91721aaebbbca994f2d2cafd3f8a9b80c7a1dd407b4"
     },
     {
       "path": "Apache/php/php-win.exe",
-      "sha256": "5e8f10f9037b25bf3b7149fb451433e50ccffcee1edf4bf9063b72582afd6cb7"
+      "sha256": "55c9d8330f170bcbaa989a3f7a3465856d10fc3beb08e33c6f14d97ba7873305"
     },
     {
       "path": "Apache/php/php.exe",
-      "sha256": "54db1035722e402a7e6d65eaa6b79f4918563387aabf2ffc479de0f2d30519fb"
+      "sha256": "f7ac47f66902244a3a3b1b3c21954b8bb7fb4573df5bb678e55ea058b989eb23"
     },
     {
       "path": "Apache/php/php.ini-development",
-      "sha256": "d516cf306782975a14485e4a6e34ebced5064dd93494eb311913130be9fe8379"
+      "sha256": "d83714b857831320cfeac1debfc8e24b93c7fe2183b19a4afc3174695c0f6d06"
     },
     {
       "path": "Apache/php/php.ini-production",
-      "sha256": "631058cef9a783d298ff10e11fc780e13de9e0eaf036447155a19eaae7adb045"
+      "sha256": "579e3049d422477d793e8fca39c09c2b9ed07930d2eb78bdd16b96d0f91b1fbd"
     },
     {
       "path": "Apache/php/php8apache2_4.dll",
-      "sha256": "e2874ef954f3c3218323469d93ff496eae0b121a990b8100335d3b7cfc060765"
+      "sha256": "dd3432c3a34c49ac5dd8c4ba6c490a1b1ec94580abc40f867386696d4b76fe04"
     },
     {
       "path": "Apache/php/php8embed.lib",
-      "sha256": "c8ab993ebecf647a655bd0272d008bb17a74b0e859a21325923aaf579b2a2560"
+      "sha256": "1b33651e9a0eda4ae1d8a7f3112621d9c18e37a82ad204e173f92129f23ddd67"
     },
     {
       "path": "Apache/php/php8phpdbg.dll",
-      "sha256": "69e37bcad421692ad638a858e312d4bf5abefe8b928a9cee03f62b0a8f9c93fe"
+      "sha256": "1ac16cb92d443424799fcb41b3ecd6eed73357f0dfd0bab89cea06f093617727"
     },
     {
       "path": "Apache/php/php8ts.dll",
-      "sha256": "2db25f9b03dcdeda268e9ada8e93a1b13124a1a823d71e19cf7e75b8d787cc53"
+      "sha256": "245ed5ec4cf5df425865be32c8bf020e23141aa9b6ec328a6c95e18680f73c12"
     },
     {
       "path": "Apache/php/phpdbg.exe",
-      "sha256": "70b33067e43c1443dc7e5019413b792b9f24a6d803e404b847d587d73235bae1"
+      "sha256": "67731b24189239069f100b44c21ad620568192c2b1acd5ea15fca82235b6281f"
     },
     {
       "path": "Apache/php/README.md",
@@ -337,27 +337,27 @@
     },
     {
       "path": "Apache/php/snapshot.txt",
-      "sha256": "b411423b61aecada3772430aab0bffbb73b1b9fb726dd991328aaa0c2db66884"
+      "sha256": "15cb79afbe260aa8c3bb5b66940bc1c5366b4cd243c5a25de13025ff11cb544a"
     },
     {
       "path": "Apache/php/readme-redist-bins.txt",
-      "sha256": "03b624b8701373fa1775f0dd5a14df265da12e95b6aed331b11854151969d6d9"
+      "sha256": "265b5b1a89a358eef71eac1aa9e7414aea03a29d14a8007587aeb064be92c960"
     },
     {
       "path": "Apache/php/extras/sbom/php.cdx.json",
-      "sha256": "69dca9ad9602b08cab231f0d77a0a093017954e465cace6030e29d7561504c0a"
+      "sha256": "e3b6c370fbad15153717ecc4eaa3d6411c2a4f7fe2ec5f425b6b6af3d1b2e2d7"
     },
     {
       "path": "Apache/php/extras/sbom/php.spdx.json",
-      "sha256": "604773fa0f408e0bb5c8d025547e21e848cf9f6c5537b8b15e35f41cbc999e13"
+      "sha256": "96c8517e206a82fbe625d75ce3a6f6587bf8e0bb496ce49e1e0028fdb8b5980d"
     },
     {
       "path": "Apache/php/extras/sbom/php.openvex.json",
-      "sha256": "efc6848823a8a63486c735585937258afa7f4ff786224f4f734e88b61d32b3f3"
+      "sha256": "942bb2069cb683bb13324c20c48cee440a2091e199383b5b1ba7deb1344e69c0"
     }
   ],
   "dependencyOverlays": [],
-  "windowsPackageVersion": "8.3.37",
+  "windowsPackageVersion": "8.3.38",
   "retainedConfiguration": [
     {
       "path": "Apache/php/extras/ssl/openssl.cnf",
@@ -365,19 +365,23 @@
       "reason": "Preserve existing OpenSSL configuration."
     }
   ],
-  "inventoryInterpretation": "Official PHP Windows 8.3.37 SBOM with custom SQLite 3.54.1 extensions and retained SQLSRV 5.12.0; app-local VC runtime managed separately.",
-  "preparedAtUtc": "2026-11-20T07:38:16.148543+00:00",
-  "installedAtUtc": "2026-11-20T07:41:32.492097+00:00",
+  "inventoryInterpretation": "Official PHP Windows 8.3.38 SBOM with custom SQLite 3.54.1 extensions and retained SQLSRV 5.12.0; app-local VC runtime managed separately.",
+  "preparedAtUtc": "2026-12-18T01:03:59.952226+00:00",
   "validation": {
     "isolatedCliChecksPassed": 10,
     "isolatedWebChecksPassed": 16,
     "isolatedGisChecksPassed": 27,
-    "isolatedCliReportSha256": "abe9f684d5b22b01f3a9f20b56b756ab7ecc3b53f8b5829310036cc7d3b48e0e",
-    "isolatedWebReportSha256": "3f1cdb9ee09c6f97ea2539bdd4a3108fed739c12f70eb3ccfdb248f21124ae74",
+    "isolatedCliReportSha256": "1818d4cdac1ca95a9040f9b9c74acc42c60b5ba8f174ef0b56044f65de3b9def",
+    "isolatedWebReportSha256": "fa259ee375f2a40fbeea4d887e78dadc6ca9ee88f31475d8f5417f5a9062c780",
+    "isolatedGisReportSha256": "717cd5226fd07d1f79744d363fc2a82e8265bf0f7d5c113b71565020506b81d4",
     "sqlsrvConnection": "Extensions loaded; no live database connection performed.",
+    "installedCliChecksPassed": 10,
     "installedWebChecksPassed": 16,
     "installedGisChecksPassed": 27,
     "runtimeChecksPassed": 8,
-    "installedWebReportSha256": "5145adee2bfe03f6c0caafa27dddb5248bb3398837cc3122d159c8c5f815ec41"
-  }
+    "installedWebReportSha256": "6fa05164296e48571a2fea6f5f9ed8169484fc11f9f24dba15e076d3ce8a7f05",
+    "installedCliReportSha256": "b87db9da5ae67a44a78e0b024e7c616ff8e3fc8d5b9e0e69851dd26bd1ccec66",
+    "installedGisReportSha256": "29a00abecb6560eef7759455af79c280781d2539b7e61f6f2517b83a9f1d0951"
+  },
+  "installedAtUtc": "2026-12-18T01:08:42.8979247Z"
 }

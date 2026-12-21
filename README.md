@@ -30,7 +30,7 @@ MS4W 4.0.4
 
 可直接使用的 Windows x64 壓縮包放在 [GitHub Releases](https://github.com/shadowjohn/ms4w_MSSQL/releases)。每個版本會一併提供 `SHA256SUMS.txt` 與 `release-manifest.json`，方便核對下載檔、來源 commit、核心工具版本與簽章狀態。
 
-目前發行版：[v2026.12.11](https://github.com/shadowjohn/ms4w_MSSQL/releases/tag/v2026.12.11)。更新 Apache 2.4.72、OpenSSL 3.5.10、Expat 2.11.0 與 ModSecurity 重編套件；PHP 維持 8.3.37，完整內容見 [版本說明](docs/releases/v2026.12.11.md)。
+目前發行版 [v2026.12.21](https://github.com/shadowjohn/ms4w_MSSQL/releases/tag/v2026.12.21) 將 PHP 更新至 8.3.38，並重編兩個 SQLite 擴充。Apache 維持 2.4.72。詳見 [版本說明](https://github.com/shadowjohn/ms4w_MSSQL/blob/v2026.12.21/docs/releases/v2026.12.21.md)。
 
 主要執行檔目前沒有 Authenticode 簽章，Windows 可能顯示未知發行者警告。下載後請先核對 SHA-256，再完整解壓縮；不要只複製單一 EXE 或 DLL。
 
@@ -38,16 +38,16 @@ MS4W 4.0.4
 
 v2026.12.11 已更新 Apache 2.4.72、OpenSSL 3.5.10、Expat 2.11.0 與 ModSecurity 2.9.15 的 12/5 重編版本；PHP 維持 8.3.37。由 v2026.11.20 升級的檔案範圍與驗證見 [Apache 更新說明](docs/apache-2.4.72-upgrade.md)。較舊版本的 Apache／VC 更新範圍見 [先前上架清單](docs/apache-2.4.71-php-refresh.md)。
 
-PHP 8.3.37 的官方來源、重編流程、部署與防護軟體執行限制見 [更新說明](docs/php-8.3.37-upgrade.md)。
+由 v2026.12.11 升級至 v2026.12.21，請更新 `Apache/php` 下的 69 個變更檔與根目錄 `PHP_RUNTIME.json`，並保留主機的 `php.ini`。來源、重編流程與部署範圍見 [PHP 8.3.38 更新說明](https://github.com/shadowjohn/ms4w_MSSQL/blob/v2026.12.21/docs/php-8.3.38-upgrade.md)。
 
 主要 runtime 版本：
 
 | 元件 | 版本 / 狀態 | 位置 |
 |---|---|---|
 | Apache | Apache/2.4.72 Win64，Apache Lounge VS18 build 2026-12-08 | `ms4w_MSSQL/Apache/bin/httpd.exe` |
-| PHP | PHP Windows 8.3.37 ZTS x64、Visual C++ 2019、Zend OPcache；SQLite3 extension 內含 SQLite 3.54.1 與 RTree | `ms4w_MSSQL/Apache/php/php.exe` |
+| PHP | PHP Windows 8.3.38 ZTS x64、Visual C++ 2019、Zend OPcache；SQLite3 extension 內含 SQLite 3.54.1 與 RTree | `ms4w_MSSQL/Apache/php/php.exe` |
 | PHP Apache module | `php8apache2_4.dll` | `ms4w_MSSQL/Apache/php/` |
-| PHP FastCGI | PHP Windows 8.3.37 x64，供 Apache 執行 PHP；舊 `cgi-bin` PHP 5／7 runtime 已移除 | `ms4w_MSSQL/Apache/php/php-cgi.exe` |
+| PHP FastCGI | PHP Windows 8.3.38 x64，供 Apache 執行 PHP；舊 `cgi-bin` PHP 5／7 runtime 已移除 | `ms4w_MSSQL/Apache/php/php-cgi.exe` |
 | MapServer | MapServer 7.7.0-dev，MS4W build string 顯示 4.0.5 | `ms4w_MSSQL/Apache/cgi-bin/mapserv.exe` |
 | GDAL / OGR | GDAL 2.4.0，released 2018-12-14 | `ms4w_MSSQL/GDAL/` |
 | Python | Python 3.7.8 | `ms4w_MSSQL/python/python.exe` |
@@ -67,11 +67,11 @@ PHP 8.3.37 的官方來源、重編流程、部署與防護軟體執行限制見
 
 其中 `pdo_geosqlite` / GeoSQLite 支援是這個整理版的重要用途之一，用來讓舊 Easymap / PHP 程式可以透過 PDO / SQLite 路線讀寫帶空間能力的 SQLite 資料，而不是只依賴純文字 WKT 或外部轉檔。
 
-PHP 8.3.37 已啟用 `sqlsrv`、`pdo_sqlsrv`、`pdo_sqlite`、`sqlite3`。其中 `php_pdo_sqlite.dll` 為可執行 `load_extension()` 的重編版本，已以 PDO 載入 SpatiaLite 5.1.0 驗證；`php_sqlite3.dll` 則為含 RTree 的重編版本。兩者是獨立 extension，重編其中之一不會改變另一個的行為。Apache FastCGI 必須保留 `C:/sqlite3_ext` 於 PATH，否則 SpatiaLite 的相依 DLL 無法被載入。
+PHP 8.3.38 已啟用 `sqlsrv`、`pdo_sqlsrv`、`pdo_sqlite`、`sqlite3`。其中 `php_pdo_sqlite.dll` 為可執行 `load_extension()` 的重編版本，已以 PDO 載入 SpatiaLite 5.1.0 驗證；`php_sqlite3.dll` 則為含 RTree 的重編版本。兩者是獨立 extension，重編其中之一不會改變另一個的行為。Apache FastCGI 必須保留 `C:/sqlite3_ext` 於 PATH，否則 SpatiaLite 的相依 DLL 無法被載入。
 
 ### PHP SQLite extension 重編與驗證
 
-目前 runtime 的 ABI 為 PHP 8.3.37、x64、ZTS、VS2019（vc16）。重編 DLL 時必須完全對齊這組 ABI；VS2022（vc17）產物不可混用。
+目前 runtime 的 ABI 為 PHP 8.3.38、x64、ZTS、VS2019（vc16）。重編 DLL 時必須完全對齊這組 ABI；VS2022（vc17）產物不可混用。
 
 - `php_pdo_sqlite.dll`：在 PDO connection 開啟 `load_extension()`，供受控的程式載入 SpatiaLite。
 - `php_sqlite3.dll`：以 RTree-enabled SQLite static library 編譯，供 `new SQLite3(...)` 讀寫 `idx_*_GEOMETRY` virtual table。
@@ -325,4 +325,4 @@ https://github.com/shadowjohn/ms4w_MSSQL
 https://github.com/shadowjohn/dem20M_terrain
 ```
 
-PHP 8.3.37 security update, reproducible SQLite build and host rollout: [docs/php-8.3.37-upgrade.md](docs/php-8.3.37-upgrade.md).
+[PHP 8.3.38 security update, SQLite build and deployment guide](https://github.com/shadowjohn/ms4w_MSSQL/blob/v2026.12.21/docs/php-8.3.38-upgrade.md).
